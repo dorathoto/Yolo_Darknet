@@ -1,3 +1,8 @@
+Curso para ensinar YOLO em Python
+
+
+
+
 #ativar dependencias
 .\env\Scripts\activate
 
